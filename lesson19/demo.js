@@ -1,0 +1,21 @@
+// the below code is doing a suryey"
+var a = 'Purnav'
+var b = 97
+var z = true
+var k = false
+
+console.log(b)
+
+var c = 97
+
+var d  = b+c
+
+console.log(d)
+console.log(b / c)
+console.log(b - c )
+console.log(b * c)
+console.log(b % c)
+
+console.log(b > c)
+console.log(b < c)
+console.log(b >= c)

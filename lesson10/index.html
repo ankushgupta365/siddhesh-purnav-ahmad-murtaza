@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced selectors, Psuedo classes and psuedo elements</title>
+    <style>
+        input[type='text'] {
+            border: 4px solid red;
+        }
+
+        .class1>p {
+            color: blueviolet;
+        }
+
+        h3+h2 {
+            color: coral;
+        }
+
+        .class2:hover {
+            background-color: aqua;
+        }
+
+        li:nth-child(6) {
+            background-color: aqua;
+        }
+
+        span:not(.hihi) {
+            color: blue;
+        }
+
+        .ss::before {
+            content: "😭";
+        }
+
+        .ss::after {
+            content: "😭";
+        }
+
+        .sss::first-letter {
+            font-size: 48px;
+        }
+    </style>
+</head>
+<body>
+    <input type="text">
+    <input type="number">
+    <div class="class1">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+    <h3>Lorem, ipsum dolor.</h3>
+    <h2>Lorem ipsum dolor sit.</h2>
+    <p class="class2">Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+    <ul>
+        <li>Mango</li>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Guava</li>
+        <li>Litchi</li>
+        <li>Watermelon</li>
+        <li>MuskMelon</li>
+        <li>Orange</li>
+        <li>Dragon Fruit</li>
+    </ul>
+    <span class="hihi">Lorem, ispansum dolor.</span>
+    <br>
+    <span class="hihihi">Lorem ispansum dolor sit amet consectetur.</span>
+    <br>
+    <span class="hihihihi">Lorem ispansum dolor sit amet consectetur.</span>
+    <br>
+    <span class="hihihihihi">Lorem ispansum dolor sit amet consectetur.</span>
+    <br>
+    <span class="hihihihihihi">Lorem ispansum dolor sit amet consectetur.</span>
+
+    <p class="ss">Lorem ipsum dolor sit.</p>
+    <p class="sss">Lorem ipsum dolor sit.</p>
+</body>
+</html>
